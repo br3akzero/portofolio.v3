@@ -25,3 +25,6 @@ dist-ssr
 
 # Project agent instructions
 AGENTS.md
+
+# OpenCode
+.opencode/
