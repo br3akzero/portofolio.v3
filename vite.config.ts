@@ -52,6 +52,7 @@ export default defineConfig({
         'blog-claude-code-hardening': resolve(__dirname, 'src/blog/claude-code-hardening.html'),
         'blog-f-claude': resolve(__dirname, 'src/blog/f-claude.html'),
         'blog-visionmcp': resolve(__dirname, 'src/blog/visionmcp.html'),
+        'blog-accessory-before-the-fact': resolve(__dirname, 'src/blog/accessory-before-the-fact.html'),
       },
     },
   },
